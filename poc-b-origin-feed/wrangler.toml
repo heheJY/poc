@@ -1,0 +1,4 @@
+name = "poc-b-origin-feed"
+main = "src/index.ts"
+compatibility_date = "2026-02-04"
+account_id = "YOUR_ACC_ID"

@@ -1,0 +1,12 @@
+name = "poc-a-no-origin"
+main = "src/index.ts"
+compatibility_date = "2026-02-04"
+account_id = "YOUR_ACC_ID"
+
+[[durable_objects.bindings]]
+name = "QUOTE"
+class_name = "QuoteRoom"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["QuoteRoom"]

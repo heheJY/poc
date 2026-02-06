@@ -1,0 +1,15 @@
+name = "poc-b-edge-aggregator-v2"
+
+main = "src/index.ts"
+compatibility_date = "2026-02-04"
+
+[vars]
+ORIGIN_BASE = "wss://poc-b-origin-feed.tjyang08.workers.dev"
+
+[[durable_objects.bindings]]
+name = "HUB"
+class_name = "Hub"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["Hub"]
